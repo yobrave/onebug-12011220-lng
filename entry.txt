@@ -1,0 +1,1 @@
+SQL was promised to read like English, which is why every query reads like a legal threat dictated by a very tired judge.
